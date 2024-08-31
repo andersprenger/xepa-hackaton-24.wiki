@@ -12,9 +12,12 @@
  [Link](https://www.figma.com/design/dDRIU6HM7GIdUm89n49sCl/Telas-Hackaton?t=Av7w0cbsMuZradOu-0)
 # Estrutura
 
-<img width="231" alt="Captura de Tela 2024-08-31 às 11 00 08" src="https://github.com/user-attachments/assets/1ae356d1-59f0-4065-b62d-ba3883bd95f5">
+<img width="147" alt="Captura de Tela 2024-08-31 às 12 15 48" src="https://github.com/user-attachments/assets/9f0aabd3-73b5-4cc6-83c3-b9a3752d9942">
 
 # Doc especializada
+[Frontend]()
+
+[Backend]()
 
 # User Stories
 **Como um usuário:** Eu quero receber alertas de desastres específicos para a minha região, para que: eu possa tomar as medidas necessárias para minha segurança.
@@ -28,8 +31,10 @@
 
 
 # Devs
-1. Augusto Agostini
+1. Augusto Agostini                    
 2. Anderson Sprenger
 3. João Vitor Moreira
 4. Lucas Brentano
 5. Piedro Rockembach
+
+![IMG_8018](https://github.com/user-attachments/assets/604bff1d-1ad3-4025-bc3d-3b8c1c0b29ec)
