@@ -17,7 +17,7 @@
 # Doc especializada
 [Frontend](https://github.com/andersprenger/xepa-hackaton-24/tree/main/frontend)
 
-[Backend]()
+[Backend](https://github.com/andersprenger/xepa-hackaton-24/blob/main/backend/README.md)
 
 # User Stories
 **Como um usuário:** Eu quero receber alertas de desastres específicos para a minha região, para que: eu possa tomar as medidas necessárias para minha segurança.
